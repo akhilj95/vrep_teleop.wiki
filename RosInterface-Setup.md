@@ -13,8 +13,8 @@ Download V-REP PRO EDU from http://www.coppeliarobotics.com/downloads.html and t
     $ echo 'export VREP_ROOT="$HOME/V-REP_PRO_EDU_V3_4_0_Linux"' >> ~/.bashrc
     $ source ~/.bashrc
 ### Some required Ubuntu packages:
-    $ sudo apt install git cmake python-tempita python-catkin-tools python-lxml default-jre
-### Saxon:
+    $ sudo apt install git cmake python-tempita python-catkin-tools python-lxml default-jre xsltproc
+### Saxon(only if you aren't using version 3.4.0 or later):
     $ cd ~/Downloads
     $ wget http://downloads.sourceforge.net/project/saxon/Saxon-HE/9.7/SaxonHE9-7-0-8J.zip
     $ cd ~
