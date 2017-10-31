@@ -11,7 +11,6 @@ Download [V-REP PRO EDU](http://www.coppeliarobotics.com/downloads.html)
     # set the VREP_ROOT variable in ~/.bashrc:
     $ echo 'export VREP_ROOT="$HOME/V-REP_PRO_EDU_V3_4_0_Linux"' >> ~/.bashrc
     $ source ~/.bashrc
-
 ### Some required Ubuntu packages:
     $ sudo apt install git cmake python-tempita python-catkin-tools python-lxml default-jre
 ### Saxon:
@@ -50,5 +49,5 @@ Edit meta/messages.txt and meta/services.txt if you need to include more ROS mes
 ## 6. Compile
     $ cd ~/vrep_ws
     $ catkin build
-If there 
+If there are any errors due to 
 
