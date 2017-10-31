@@ -6,6 +6,6 @@ Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation
 
 ## 2. Create a catkin workspace and initialize it
 >    $ mkdir -p ~/vrep_ws/src
->    $ cd ~/vrep_ws
->    $ catkin init
+$ cd ~/vrep_ws
+$ catkin init
 
