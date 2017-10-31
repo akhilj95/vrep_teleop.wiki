@@ -5,7 +5,7 @@ The following tutorial walks you through the manual installation of RosInterface
 Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation) to properly install the desktop-full version of ROS kinetic.
 ### V-REP
 Download V-REP PRO EDU from http://www.coppeliarobotics.com/downloads.html.
-
+And unpack using:
     $ cd ~
     $ tar zvxf ~/Downloads/V-REP_PRO_EDU*.tar.gz
    
