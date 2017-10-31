@@ -31,7 +31,7 @@ Download [V-REP PRO EDU](http://www.coppeliarobotics.com/downloads.html)
 ## 2. Create a catkin workspace and initialize it:
     $ mkdir -p ~/vrep_ws/src
     $ cd ~/vrep_ws
-    $ catkin_init_workspace
+    $ catkin init
 
 ## 3. Copy the required plugins
 * From the programming/ros_packages folder copy all the folders to vrep_ws/src. 
@@ -39,6 +39,16 @@ Download [V-REP PRO EDU](http://www.coppeliarobotics.com/downloads.html)
 
 ## 4. Install v_repStubsGen:
     $ cd ~/vrep_ws/src/vrep_ros_interface
-    $ 
+    $ mkdir external
+    $ cd external
+    $ git clone --recursive https://github.com/fferri/v_repStubsGen.git
+    $ export PYTHONPATH=$PYTHONPATH:$PWD
 
+## 5. Add ROS messages
+Edit meta/messages.txt and meta/services.txt if you need to include more ROS messages/services. You need to specify the full message/service type, i.e. geometry_msgs/Twist rather than Twist.
+
+## 6. Compile
+    $ cd ~/vrep_ws
+    $ catkin build
+If there 
 
