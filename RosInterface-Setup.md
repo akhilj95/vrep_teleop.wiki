@@ -72,3 +72,4 @@ Make sure you have those packages installed. If they are already installed then 
 ## 9. Open another terminal and launch V-REP
     $ cd $VREP_ROOT
     $ ./vrep.sh
+Check if the RosInterface gets loaded successfully.
