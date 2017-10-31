@@ -50,5 +50,11 @@ Edit meta/messages.txt and meta/services.txt if you need to include more ROS mes
 ## 6. Compile
     $ cd ~/vrep_ws
     $ catkin build
-If there are any errors due to 
+If there are any errors like
+> CMake Warning at /opt/ros/kinetic/share/catkin/cmake/catkin_package.cmake:166 (message):
+  catkin_package() DEPENDS on 'nav_msgs' but neither 'nav_msgs_INCLUDE_DIRS'
+  nor 'nav_msgs_LIBRARIES' is defined.
+Call Stack (most recent call first):
+  /opt/ros/kinetic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
+  CMakeLists.txt:12 (catkin_package)
 
