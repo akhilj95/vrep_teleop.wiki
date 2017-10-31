@@ -2,6 +2,12 @@
 ## Using vrep_teleop:
 For running this project you need to install V-REP and setup its RosInterface plugin. Follow this [guide](https://github.com/akhilj95/vrep_teleop/wiki/RosInterface-Setup) for the setup.
 
-Download and extract this project in the same catkin workspace as used for the RosInterface. Open meta/messages.txt in vrep_ros_interface package and add 
+Download and extract this project in the same catkin workspace as used for the RosInterface. Open meta/messages.txt of vrep_ros_interface package and add 
+
     vrep_teleop/Joints
+
+In CMakeLists.txt of vrep_ros_interface package add 'vrep_teleop' to the list of package names in catkin_package(). Open package.xml, and add these two lines:
+
+    <build_depend>vrep_teleop</build_depend>
+    <run_depend>vrep_teleop</run_depend>
 
