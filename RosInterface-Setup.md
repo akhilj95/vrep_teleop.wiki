@@ -23,16 +23,16 @@ Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation
     $ echo 'export VREP_ROOT="$HOME/V-REP_PRO_EDU_V3_4_0_Linux"' >> ~/.bashrc
     # make sure the folder name is same as your installed folder's
 
-## 2. Create a catkin workspace and initialize it:
+## 3. Create a catkin workspace and initialize it:
     $ mkdir -p ~/vrep_ws/src
     $ cd ~/vrep_ws
     $ catkin_init_workspace
 
-## 3. Copy the required plugins
-*From the programming/ros_packages folder copy all the folders to vrep_ws/src. 
-*Rename the 'v_repExtRosInterface' folder to 'vrep_ros_interface'.
+## 4. Copy the required plugins
+* From the programming/ros_packages folder copy all the folders to vrep_ws/src. 
+* Rename the 'v_repExtRosInterface' folder to 'vrep_ros_interface'.
 
-## 4. Install v_repStubsGen:
+## 5. Install v_repStubsGen:
     $ cd ~/vrep_ws/src/vrep_ros_interface
     $ 
 
