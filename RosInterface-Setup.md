@@ -3,10 +3,8 @@ You can find the source for RosInterface plugin in the programming/ros_packages 
 ## 1. Install the required softwares:
 ### ROS kinetic:
 Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation) to properly install the desktop-full version of ROS kinetic.
-
 ### Some required Ubuntu packages:
     $ sudo apt install git cmake python-tempita python-catkin-tools python-lxml default-jre
-
 ### SAXON:
     $ cd ~/Downloads
     $ wget http://downloads.sourceforge.net/project/saxon/Saxon-HE/9.7/SaxonHE9-7-0-8J.zip
