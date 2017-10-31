@@ -1,13 +1,13 @@
 You can find the source for RosInterface plugin in the programming/ros_packages folder of your V-REP installatio. The following tutorial walks you through the manual installation of this interface for ROS Kinetic.
 
-## 1. Install the required softwares
-### ROS kinetic
+## 1. Install the required softwares:
+### ROS kinetic:
 Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation) to properly install the desktop-full version of ROS kinetic.
 
 ### Some required Ubuntu packages:
     $ sudo apt install git cmake python-tempita python-catkin-tools python-lxml default-jre
 
-### SAXON
+### SAXON:
     $ cd ~/Downloads
     $ wget http://downloads.sourceforge.net/project/saxon/Saxon-HE/9.7/SaxonHE9-7-0-8J.zip
     $ cd ~
@@ -20,12 +20,14 @@ Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation
     $ echo 'export PATH="$PATH:$HOME/saxon/bin"' >> ~/.bashrc
     $ source ~/.bashrc
 
-## 2. Create a catkin workspace and initialize it
+## 2. Set the VREP_ROOT variable in ~/.bashrc:
+    $ echo 'export VREP_ROOT="$HOME/V-REP_PRO_EDU_V3_4_0_Linux"' >> ~/.bashrc
+    # make sure the folder name is same as your installed folder's
 
-## 2. Create a catkin workspace and initialize it
+## 2. Create a catkin workspace and initialize it:
     $ mkdir -p ~/vrep_ws/src
     $ cd ~/vrep_ws
-    $ catkin init
+    $ catkin_init_workspace
 
 ## 2. Copy the 
 
