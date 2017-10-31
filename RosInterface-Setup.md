@@ -5,12 +5,13 @@ The following tutorial walks you through the manual installation of RosInterface
 Follow the instruction on [ROS Kinetic](http://wiki.ros.org/kinetic/Installation) to properly install the desktop-full version of ROS kinetic.
 ### V-REP
 Download V-REP PRO EDU from http://www.coppeliarobotics.com/downloads.html.
->    $ cd ~
->    $ tar zvxf ~/Downloads/V-REP_PRO_EDU*.tar.gz
->   
->    # set the VREP_ROOT variable in ~/.bashrc:
->    $ echo 'export VREP_ROOT="$HOME/V-REP_PRO_EDU_V3_4_0_Linux"' >> ~/.bashrc
->    $ source ~/.bashrc
+
+    $ cd ~
+    $ tar zvxf ~/Downloads/V-REP_PRO_EDU*.tar.gz
+   
+    # set the VREP_ROOT variable in ~/.bashrc:
+    $ echo 'export VREP_ROOT="$HOME/V-REP_PRO_EDU_V3_4_0_Linux"' >> ~/.bashrc
+    $ source ~/.bashrc
 ### Some required Ubuntu packages:
     $ sudo apt install git cmake python-tempita python-catkin-tools python-lxml default-jre
 ### Saxon:
