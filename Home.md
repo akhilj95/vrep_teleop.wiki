@@ -11,3 +11,4 @@ In CMakeLists.txt of vrep_ros_interface package add 'vrep_teleop' to the list of
     <build_depend>vrep_teleop</build_depend>
     <run_depend>vrep_teleop</run_depend>
 
+Rebuild your catkin workspace and copy the library file libv_repExtRosInterface.so in devel/lib folder to your V-REP installation folder.
