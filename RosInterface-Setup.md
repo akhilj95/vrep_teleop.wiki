@@ -34,8 +34,8 @@ Download V-REP PRO EDU from http://www.coppeliarobotics.com/downloads.html and t
     $ catkin init
 
 ## 3. Copy the required plugins
-* From the programming/ros_packages folder copy all the folders to vrep_ws/src. 
-* Rename the 'v_repExtRosInterface' folder to 'vrep_ros_interface'.
+* From the _programming/ros_packages_ folder copy all the folders to _vrep_ws/src_. 
+* Rename the _v_repExtRosInterface_ folder to _vrep_ros_interface_.
 
 ## 4. Install v_repStubsGen:
     $ cd ~/vrep_ws/src/vrep_ros_interface
@@ -45,7 +45,7 @@ Download V-REP PRO EDU from http://www.coppeliarobotics.com/downloads.html and t
     $ export PYTHONPATH=$PYTHONPATH:$PWD
 
 ## 5. Add ROS messages
-Edit meta/messages.txt and meta/services.txt if you need to include more ROS messages/services. You need to specify the full message/service type, i.e. geometry_msgs/Twist rather than Twist.
+Edit _meta/messages.txt_ and _meta/services.txt_ if you need to include more ROS messages/services. You need to specify the full message/service type, i.e. geometry_msgs/Twist rather than Twist.
 
 ## 6. Compile
     $ cd ~/vrep_ws
@@ -59,8 +59,16 @@ Call Stack (most recent call first):
   /opt/ros/kinetic/share/catkin/cmake/catkin_package.cmake:102 (_catkin_package)
   CMakeLists.txt:12 (catkin_package)
 
-Make sure you have those packages installed. If they are already installed then add those package names to the find package list in CMakeList.txt of vrep_ros_interface folder and also add them to the package.xml file. Before you rebuild the workspace do 
+Make sure you have those packages installed. If they are already installed then add those package names to the find package list in _CMakeList.txt_ of _vrep_ros_interface_ folder and also add them to the _package.xml_ file. Before you rebuild the workspace clean it using:
+
     $ catkin clean
 
-## 7. Source the workspace:
-    $ cd ../..
+## 7. Copy library in your V-REP installation folder
+    $ cp -iv devel/lib/libv_repExtRosInterface.so "$VREP_ROOT/"
+
+## 8. Open a new terminal and launch roscore:
+    $ roscore
+
+## 9. Open another terminal and launch V-REP
+    $ cd $VREP_ROOT
+    $ ./vrep.sh
